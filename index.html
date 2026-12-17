@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OneBok | Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="auth">
+      <section class="auth-intro">
+        <div class="logo">O</div>
+        <h1>OneBok</h1>
+        <p>Simple shop management for everyday Nigerian businesses.</p>
+        <p style="font-size: 13px; color: #84929c">
+          Fast sales • Easy shift closing • Owner control
+        </p>
+      </section>
+      <section class="auth-card">
+        <p class="eyebrow">SALES REP LOGIN</p>
+        <h2>Welcome back</h2>
+        <p class="muted">Enter your PIN to start selling.</p>
+        <div class="pin" id="pin">••••</div>
+        <div class="keypad">
+          <button class="key" data-pin="1">1</button
+          ><button class="key" data-pin="2">2</button
+          ><button class="key" data-pin="3">3</button
+          ><button class="key" data-pin="4">4</button
+          ><button class="key" data-pin="5">5</button
+          ><button class="key" data-pin="6">6</button
+          ><button class="key" data-pin="7">7</button
+          ><button class="key" data-pin="8">8</button
+          ><button class="key" data-pin="9">9</button
+          ><button class="key" style="visibility: hidden"></button
+          ><button class="key" data-pin="0">0</button
+          ><button class="key" data-pin="del">⌫</button>
+        </div>
+        <button class="btn dark wide" id="login">Continue</button>
+        <p style="text-align: center; font-size: 11px; color: #89949d">
+          Demo PIN: <b>1234</b>
+        </p>
+      </section>
+    </main>
+    <div id="toast" class="toast"></div>
+    <script src="js/app.js"></script>
+  </body>
+</html>

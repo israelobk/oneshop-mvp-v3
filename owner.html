@@ -1,0 +1,139 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OneBok | Owner Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="logo">O</span>OneBok</div>
+      <nav class="owner-nav">
+        <a class="active" href="owner.html">Overview</a
+        ><a href="#money">Money</a><a href="products.html">Products</a
+        ><a href="#stock">Stock</a><a href="#activity">Activity</a>
+      </nav>
+      <span>Owner</span>
+    </header>
+    <main class="owner-page">
+      <div class="owner-head">
+        <div>
+          <p class="eyebrow">OWNER DASHBOARD</p>
+          <h1 style="margin: 0">Good evening, Israel.</h1>
+          <p class="muted">Here is what needs your attention today.</p>
+        </div>
+        <span class="tag">13 Dec 2026</span>
+      </div>
+      <section class="alert">
+        <div class="alert-icon">!</div>
+        <div class="grow">
+          <b>Shift count needs attention</b>
+          <div class="muted" style="font-size: 12px">
+            Main Store • Amaka O. • Shift #04
+          </div>
+          <div style="font-size: 12px; margin-top: 5px">
+            Cash counted <b>₦82,000</b> vs OneBok record <b>₦85,000</b> •
+            Difference <b class="danger">₦3,000</b>
+          </div>
+        </div>
+        <button
+          class="btn"
+          style="background: #fff; border: 1px solid #dca6a6; color: #8f3535"
+          onclick="alert('Shift #04 opened for review.')"
+        >
+          Check
+        </button>
+      </section>
+      <section class="stats">
+        <div class="stat">
+          <span>Sales today</span><strong>₦270,500</strong><small>Today</small>
+        </div>
+        <div class="stat">
+          <span>Number of sales</span><strong>42</strong><small>Today</small>
+        </div>
+        <div class="stat">
+          <span>Est. Profit</span><strong>₦64,200</strong><small>Today</small>
+        </div>
+        <div class="stat">
+          <span>Issues to Check</span><strong>2</strong
+          ><small>Needs attention</small>
+        </div>
+      </section>
+      <section class="dash">
+        <div class="panel" id="money">
+          <p class="eyebrow">MONEY TODAY</p>
+          <h2>How customers paid</h2>
+          <div class="barrow">
+            <span>Cash</span><b>₦85,000</b>
+            <div class="bar"><i style="width: 31%"></i></div>
+          </div>
+          <div class="barrow">
+            <span>POS</span><b>₦140,500</b>
+            <div class="bar"><i style="width: 52%"></i></div>
+          </div>
+          <div class="barrow">
+            <span>Transfer</span><b>₦45,000</b>
+            <div class="bar"><i style="width: 17%"></i></div>
+          </div>
+        </div>
+        <div class="panel" id="stock">
+          <p class="eyebrow">STOCK</p>
+          <h2>Items to check</h2>
+          <div class="issue">
+            <span>🔴</span>
+            <div class="grow">
+              <b>Peak Milk 400g</b
+              ><small class="muted">Stock has gone below zero</small>
+            </div>
+            <span class="tag danger">Critical</span>
+          </div>
+          <div class="issue">
+            <span>🟠</span>
+            <div class="grow">
+              <b>Golden Penny Spaghetti</b
+              ><small class="muted">4 units left</small>
+            </div>
+            <span class="tag">Low</span>
+          </div>
+        </div>
+        <div class="panel wide" id="activity">
+          <p class="eyebrow">ACTIVITY & ISSUES</p>
+          <h2>Recent activity</h2>
+          <div class="activity">
+            <span class="muted">5:18 PM</span>
+            <div class="grow">
+              <b>Shift count needs checking</b
+              ><small class="muted">Amaka O. • Cash difference of ₦3,000</small>
+            </div>
+            <span class="tag danger">Check</span>
+          </div>
+          <div class="activity">
+            <span class="muted">4:56 PM</span>
+            <div class="grow">
+              <b>Stock problem detected</b
+              ><small class="muted">Peak Milk 400g has gone below zero</small>
+            </div>
+            <span class="tag danger">Stock</span>
+          </div>
+          <div class="activity">
+            <span class="muted">4:43 PM</span>
+            <div class="grow">
+              <b>Shift #03 checked</b
+              ><small class="muted">Chidi A. • No difference</small>
+            </div>
+            <span class="tag success">OK</span>
+          </div>
+          <div class="activity">
+            <span class="muted">4:10 PM</span>
+            <div class="grow">
+              <b>Offline sales synced</b
+              ><small class="muted">17 sales sent to OneBok</small>
+            </div>
+            <span class="tag success">Synced</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

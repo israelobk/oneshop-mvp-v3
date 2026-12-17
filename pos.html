@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OneBok | Make Sale</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="logo">O</span>OneBok</div>
+      <div class="grow"></div>
+      <span class="shift-hide">Shift #04 • Amaka O. • 🟢 Synced</span
+      ><a class="btn outline" href="close-shift.html">Close Shift</a
+      ><a class="btn outline" href="index.html">Lock</a>
+    </header>
+    <main class="pos">
+      <section class="products">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">SALES REP MODE</p>
+            <h1>Make Sale</h1>
+          </div>
+          <span class="muted">▣ Scan item</span>
+        </div>
+        <input
+          id="search"
+          class="search"
+          placeholder="Search item, barcode or product name..."
+        />
+        <div id="products" class="grid"></div>
+      </section>
+      <aside class="cart">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">CURRENT SALE</p>
+            <h2>Cart <span id="count">(0)</span></h2>
+          </div>
+          <button id="clear" style="border: 0; background: none">Clear</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="total">
+          <span>Total</span><strong id="total">₦0</strong>
+        </div>
+        <p class="payment-label">HOW CUSTOMER PAID</p>
+        <div class="paygrid">
+          <button class="pay" data-method="Cash">CASH</button
+          ><button class="pay" data-method="POS">POS</button
+          ><button class="pay" data-method="Transfer">TRANSFER</button>
+        </div>
+        <p class="note">
+          Just record how the customer paid. OneBok does not collect the money.
+        </p>
+      </aside>
+    </main>
+    <div id="modal" class="modal">
+      <div class="modal-card">
+        <div style="font-size: 42px">✓</div>
+        <p class="eyebrow">SALE COMPLETED</p>
+        <h2>Sale recorded</h2>
+        <p id="receiptText" class="muted"></p>
+        <p
+          id="receiptId"
+          style="
+            background: #f2f5f7;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 800;
+          "
+        ></p>
+        <button class="btn dark wide" id="newSale">New Sale</button>
+      </div>
+    </div>
+    <script src="js/app.js"></script>
+    <script src="js/pos.js"></script>
+  </body>
+</html>

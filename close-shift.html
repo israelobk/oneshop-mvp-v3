@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OneBok | Close Shift</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="logo">O</span>OneBok</div>
+      <div class="grow"></div>
+      <span class="shift-hide">Shift #04 • Amaka O.</span
+      ><a class="btn outline" href="pos.html">Back to Sale</a>
+    </header>
+    <main class="page">
+      <p class="eyebrow">CLOSE SHIFT</p>
+      <div class="heading">
+        <div>
+          <h1>Close your shift</h1>
+          <p class="muted">
+            Count the money and payments you have before you close.
+          </p>
+        </div>
+      </div>
+      <section class="close-card">
+        <div class="notice">
+          <b>Count everything carefully.</b><br /><span class="muted"
+            >Enter the exact amount you counted. You will not see what OneBok
+            expects before you submit.</span
+          >
+        </div>
+        <div class="count-grid">
+          <label class="field"
+            ><span>Cash</span>
+            <div class="money">
+              <span>₦</span><input id="cash" inputmode="numeric" /></div></label
+          ><label class="field"
+            ><span>POS Sales</span>
+            <div class="money">
+              <span>₦</span><input id="pos" inputmode="numeric" /></div></label
+          ><label class="field"
+            ><span>Bank Transfer</span>
+            <div class="money">
+              <span>₦</span><input id="transfer" inputmode="numeric" /></div
+          ></label>
+        </div>
+        <label class="field" style="display: block; margin-top: 18px"
+          ><span>Note (optional)</span
+          ><textarea
+            id="note"
+            placeholder="e.g. ₦500 taken for fuel"
+          ></textarea></label
+        ><button class="btn dark wide" id="submit">SUBMIT & CLOSE SHIFT</button>
+        <p id="security" class="security">
+          Once submitted, your count cannot be changed.
+        </p>
+      </section>
+    </main>
+    <script src="js/close.js"></script>
+  </body>
+</html>

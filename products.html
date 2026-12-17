@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OneBok | Products</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="logo">O</span>OneBok</div>
+      <nav class="owner-nav">
+        <a href="owner.html">Overview</a
+        ><a class="active" href="products.html">Products</a>
+      </nav>
+      <span>Owner</span>
+    </header>
+    <main class="owner-page">
+      <div class="owner-head">
+        <div>
+          <p class="eyebrow">PRODUCTS</p>
+          <h1 style="margin: 0">Products</h1>
+          <p class="muted">
+            Add an item once and your sales reps can start selling it.
+          </p>
+        </div>
+        <button class="btn dark" id="addBtn">+ Add Product</button>
+      </div>
+
+      <section class="panel">
+        <input
+          id="searchProducts"
+          class="search"
+          placeholder="Search product name or barcode..."
+        />
+        <div id="productList" style="margin-top: 15px"></div>
+      </section>
+    </main>
+
+    <div class="modal" id="productModal">
+      <div class="modal-card" style="text-align: left; max-width: 500px">
+        <p class="eyebrow">ADD PRODUCT</p>
+        <h2 style="margin-top: 0">Add a new product</h2>
+        <p class="muted" style="font-size: 13px">
+          Keep it simple. Enter only what you need to start selling.
+        </p>
+        <label class="field" style="display: block; margin-top: 18px"
+          ><span>Product name</span>
+          <input
+            id="name"
+            class="search"
+            placeholder="e.g. Indomie Chicken 70g"
+            style="margin-top: 8px"
+          />
+        </label>
+        <div class="count-grid" style="margin-top: 15px">
+          <label class="field"
+            ><span>Selling price</span>
+            <div class="money">
+              <span>₦</span
+              ><input id="price" inputmode="numeric" placeholder="750" />
+            </div>
+          </label>
+          <label class="field"
+            ><span>Opening stock</span>
+            <div class="money">
+              <span>#</span
+              ><input id="stock" inputmode="numeric" placeholder="20" />
+            </div>
+          </label>
+        </div>
+        <label class="field" style="display: block; margin-top: 15px"
+          ><span>Barcode (optional)</span>
+          <input
+            id="barcode"
+            class="search"
+            placeholder="Scan or type barcode"
+            style="margin-top: 8px"
+          />
+        </label>
+        <div style="display: flex; gap: 8px; margin-top: 20px">
+          <button
+            class="btn"
+            id="cancel"
+            style="flex: 1; border: 1px solid #dce2e7; background: #fff"
+          >
+            Cancel
+          </button>
+          <button class="btn dark" id="save" style="flex: 1">
+            Save Product
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/products.js"></script>
+  </body>
+</html>
